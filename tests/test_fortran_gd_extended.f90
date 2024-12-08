@@ -1,10 +1,4 @@
-! This is just a "translation" of the cfirst example of the GD lib C
-! documentation at https://libgd.github.io/manuals/2.3.3/files/preamble-txt.html
-! to the Fortran language
-!
-! All bugs are my own
-
-program test_fortran_gd
+program test_fortran_gd_extended
   use iso_c_binding,  only: c_ptr, c_int, c_null_char
   use fortran_libgd
   implicit none
@@ -87,4 +81,4 @@ program test_fortran_gd
 
    
   
-end program test_fortran_gd
+end program test_fortran_gd_extended
