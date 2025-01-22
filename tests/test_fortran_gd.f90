@@ -38,10 +38,10 @@ program test_fortran_gd
 
   ! Open a file for writing. "wb" means "write binary", important
   ! under MSDOS, harmless under Unix. */
-  pngout = gd_fopen("test.png"//c_null_char, "wb"//c_null_char)
+  pngout = gd_fopen("outpics/test.png"//c_null_char, "wb"//c_null_char)
 
   ! Do the same for a JPEG-format file. *
-  jpegout =  gd_fopen("test.jpeg"//c_null_char, "wb"//c_null_char)
+  jpegout =  gd_fopen("outpics/test.jpeg"//c_null_char, "wb"//c_null_char)
 
   ! Output the image to the disk file in PNG format.
   call gdImagePng(im, pngout)
