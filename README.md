@@ -1,4 +1,4 @@
-# fortran-gdlib
+# assemblefile
 Fortran binding for the GD graphics library [https://libgd.github.io/](https://libgd.github.io/).
 
 ## Table of Contents
@@ -257,7 +257,7 @@ Animation of an image that is rotated
 <a name="video"></a>
 ### Video Manipulation
 Using [FFMPG](https://www.ffmpeg.org/) it is also possible to use GDlib - and
-consequently fortran-gdlib - to manipulate videos .
+consequently assemblefile - to manipulate videos .
 
 To do so a pipe from (for input) and another pipe to ffmpeg are created.
 The advantage of this approach is that the internals of the codecs do not 
