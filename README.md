@@ -1,4 +1,4 @@
-# assemblefile
+# doodle
 Fortran binding for the GD graphics library [https://libgd.github.io/](https://libgd.github.io/).
 
 ## Table of Contents
